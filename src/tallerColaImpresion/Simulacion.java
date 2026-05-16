@@ -17,7 +17,7 @@ public class Simulacion {
 				tarea = new Tarea(segundoActual);
 				
 				if(!impresoraLaboratorio.estaOcupada()) {
-					
+					tiempoEspera.encolar(segundoActual - tarea.tiempoEspera(segundoActual));
 				}
 			}
 			impresoraLaboratorio.tictac();
