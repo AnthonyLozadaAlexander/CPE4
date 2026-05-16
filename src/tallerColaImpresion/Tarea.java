@@ -22,7 +22,8 @@ public class Tarea {
 	
 	public int tiempoEspera(int tiempoActual) {
 		// restar MarcaTiempo al tiempoActual para obtener el tiempo de espera
-		return tiempoActual - this.marcaTiempo;
+		int tiempoEspera = tiempoActual - this.marcaTiempo;
+		return tiempoEspera;
 	}
 
 }
